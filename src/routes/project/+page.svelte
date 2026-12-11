@@ -1,6 +1,7 @@
 <script>
   import MockUp from "../project/mockup.png";
   import Mockup_Infinito from "../project/mockup_app_infinito.png";
+  import Mockup_TessereApp from "../project/tessereApp_mockup.png";
   import {
     FolderGit2,
     Undo2,
@@ -18,6 +19,19 @@
 
   // Ogni progetto alterna automaticamente: foto | testo  →  testo | foto
   const projects = [
+    {
+      title: "TessereApp",
+      category: "Progetto Personale",
+      icon: Telescope,
+      color: "#468faf",
+      media: { type: "image", src: Mockup_TessereApp, alt: "Mockup app TessereApp" },
+      desc: "Come progetto personale per migliorare le mie competenze con Flutter ho sviluppato TessereApp, un'app mobile per gestire carte fedeltà e tessera sanitaria in un unico posto, con codice a barre pronto per la cassa, preferiti e categorie. Il codice fiscale si calcola in automatico dai dati personali. Ho curato anche il design, con tema chiaro e scuro.",
+      chips: [
+        { label: "Flutter", icon: Smartphone },
+        { label: "Dart", icon: Code },
+        { label: "Mobile Developer", icon: Layers },
+      ],
+    },
     {
       title: "App del Planetario di Torino",
       category: "Progetto ITS",
